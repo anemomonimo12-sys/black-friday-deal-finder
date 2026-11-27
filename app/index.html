@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Real Black Friday Deals, Checked 27 Nov 2026</title>
+<meta name="description" content="24 real Black Friday deals from Walmart, Amazon, Best Buy and Ring — every price checked on 27 Nov 2026, with an honest verdict on whether each one is actually a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="brand">
+      <span class="brand-name">Deal<span class="hound">Hound</span></span>
+      <span class="brand-tag">Black Friday 2026</span>
+    </div>
+    <h1>Real Black Friday deals, checked today — not just big red percentages.</h1>
+    <p class="lede">Every price below was read on <strong>27 Nov 2026</strong> at the store's own
+    product page or in a deals source that names the store. Each deal carries an honest
+    verdict: <strong>New low</strong> (lowest price ever seen), <strong>Strong price</strong>
+    (a genuinely good cut) or <strong>Routine sale</strong> (a fair price, nothing special).
+    If a price is inflated or the "discount" is against a made-up list price, we say so.</p>
+    <div class="stats">
+      <span class="stat"><b id="stat-deals">–</b></span>
+      <span class="stat"><b id="stat-stores">–</b></span>
+      <span class="stat"><b id="stat-cats">–</b></span>
+      <span class="stat"><b id="stat-newlows">–</b></span>
+      <span class="stat"><b id="stat-best">–</b></span>
+      <span class="stat">Checked <b>27 Nov 2026</b></span>
+    </div>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="search-row">
+    <label class="search-box">
+      <input id="search" type="search" placeholder="Search deals — try &quot;dyson&quot;, &quot;OLED&quot; or &quot;AirPods&quot;" autocomplete="off">
+      <button id="clear-search" class="clear-btn" type="button" aria-label="Clear search">✕</button>
+    </label>
+    <label class="sort-wrap">Sort by
+      <select id="sort" aria-label="Sort deals"></select>
+    </label>
+  </div>
+  <div id="filters"></div>
+  <p class="result-line" id="result-line"></p>
+</div>
+
+<div id="compare-mount"></div>
+
+<main class="grid" id="grid" aria-live="polite"></main>
+
+<section class="method">
+  <details>
+    <summary>How we check a deal</summary>
+    <p>Every deal on this page was checked on 27 Nov 2026 (WIB). The sale price and the
+    usual price come from the store's own product page, or from a deals source that names
+    the store (9to5Toys, DealNews, Slickdeals, Techlicious, PCGuide, Gizmodo, The Verge).
+    The discount % is computed from those two prices, so it always matches the maths.</p>
+    <ul>
+      <li><strong>New low</strong> — the lowest price we could find evidence for, ever (e.g. a record low per CamelCamelCamel or a deals site).</li>
+      <li><strong>Strong price</strong> — a deep, genuine cut on a current model, even if it has been this cheap before.</li>
+      <li><strong>Routine sale</strong> — a fair price, but only a small cut or a match of a recent low. Worth buying if you need it, not worth rushing for.</li>
+    </ul>
+    <p>Prices change fast during Black Friday week and can differ by colour, size or
+    membership. Always confirm the price on the store page before you pay — the link on
+    each card takes you straight there. "Usual price" is the store's list price unless the
+    card says otherwise.</p>
+  </details>
+</section>
+
+<footer>
+  <p>DealHound is an independent deal finder. Prices were checked on 27 Nov 2026 and may have changed since.
+  Store links go to the retailer's own product page.</p>
+  <p>Deals: 24 · Stores: Walmart, Amazon, Best Buy, Ring · Categories: TVs, headphones &amp; audio,
+  vacuums &amp; cleaning, laptops, wearables, smart home, kitchen &amp; fun.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="render.js"></script>
+<script src="filters.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
